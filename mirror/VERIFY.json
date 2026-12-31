@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-31T17:57:19.665956+00:00",
+  "git": {
+    "local_count": 20,
+    "remote_count": 20,
+    "mismatches": [
+      {
+        "ref": "refs/heads/master",
+        "local": "74f6ea94eae45c8fb89a23cc94802e57ce279a84",
+        "remote": "195d607880278c4859f9c0519d19bbc0d016b18c"
+      }
+    ],
+    "missing_remote": [],
+    "extra_remote": []
+  },
+  "checksums": {
+    "ok": 4,
+    "failed": [],
+    "missing": []
+  },
+  "release_assets": {
+    "local_count": 5,
+    "remote_count": 5,
+    "size_mismatches": [],
+    "missing_remote": []
+  },
+  "bundle_verify": {
+    "ok": true,
+    "output": "The bundle contains these 20 refs:\n236ee61d201e45b1fe33a58b290adb7ee32d3488 refs/heads/formula\n74f6ea94eae45c8fb89a23cc94802e57ce279a84 refs/heads/master\n4daa6ed0b46fdd994e46403feb049b162eca19b8 refs/heads/v2\na57b0c2f72ae9680110723d4aaea2927f08e4880 refs/tags/mirror-archive-20270101-014613\n1ec2661dda1ef16f58b2a3d614b11a2bcd0a2f2f refs/tags/v1.1.0\n6d634ca320acca28a84f25888a04c0861548d5ed refs/tags/v1.2.0\neb62256d165607c6877ce88efbba10c119137b3d refs/tags/v1.3.0\n3e004d900b103379c2d62657a3070de4a2e8585a refs/tags/v1.4.0\ndea7ba0ec43a4c29a6642d02b6edc73b8b0369f0 refs/tags/v1.4.1\n7113dd8d901e233dca079d011f20fda7df0c97c8 refs/tags/v2.0.0\nf913584589abee1e6a1f12a2aecb54bee647ef9c refs/tags/v2.0.1\n893639e517e771a4aa4446594a7780b515736d9d refs/tags/v2.0.2\n6dd1fd63ac0b6dffda67a4bc062befc789f87beb refs/tags/v2.1.0\n0f1120cd70303692ba08060bb04b7372fc8187dc refs/tags/v2.2.0\n843bd24e56450791ad122a2f3875956a0a70ec6e refs/tags/v2.3.0\n9c707178ff9056ee64c88b3b79128d72ca3b10ff refs/tags/v2.3.1\n71829c520235b733870563f30dceef9ef4dbbb98 refs/tags/v2.3.2\nd42834f3a82cebe6b54fd67b1f7f50582ea287dc refs/tags/v2.4.0\n933159f9391f9be1b41b51e85885722124f8a7aa refs/tags/v2.4.1\ne37e060d6f97274c1e967cea40609623493bce25 refs/tags/v2.5.0\nThe bundle records a complete history.\n/home/user/excelize-mirror-20270101/archive/20270101-015617/excelize-all-refs-20270101-015617.bundle is okay"
+  },
+  "ok": false
+}

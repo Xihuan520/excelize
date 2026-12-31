@@ -1,52 +1,85 @@
-# excelize 完整镜像归档（Xihuan520/excelize）
+# bufanyun/excelize 完整镜像说明
 
-- 上游仓库：https://github.com/bufanyun/excelize
-- 镜像仓库：https://github.com/Xihuan520/excelize
-- 归档生成时间（UTC）：2026-12-31 17:46:44
-- 归档原则：**只增不删**；完整保留分支、标签、PR 引用、Issue/PR 讨论、Release 附件、Wiki 与离线源码包。
+- 生成时间：2027-01-01 01:57:19 +0800（CST）
+- 上游：https://github.com/bufanyun/excelize
+- 目标仓库：https://github.com/Xihuan520/excelize
+- 镜像提交：`74f6ea94eae45c8fb89a23cc94802e57ce279a84`
+- 归档 Release：https://github.com/Xihuan520/excelize/releases/tag/archive-20270101-015617
 
-## 归档内容
+## 1. 采集结果
 
-- Git 全量引用：`heads`、`tags`、`refs/pull/*`（PR 头映射为 `pr/N`，合并引用映射为 `pr/N-merge`）。
-- 协作记录：Issue 0 条、PR 0 条，评论/评审/文件/提交保存在 `mirror/issues`、`mirror/pulls`。
-- Release：上游每个 Release 的说明与原始附件；PyPI 历史发行包补档；每个标签的离线源码归档。
-- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-nightly-*` 预发布 Release（手工 `mirror-archive-*` Release 不受影响）。
-- Wiki：如上游存在 Wiki，已同步到本仓库 Wiki。
-- 附件中的图片/视频：尽力下载到 `mirror/attachments/`，清单见 `mirror/attachments/manifest.jsonl`。
+| 项目 | 数量 |
+| --- | ---: |
+| 分支 | 3 |
+| 标签 | 16 |
+| Issue | 0 |
+| PR | 0 |
+| 评论 | 0 |
+| PR Review | 0 |
+| Review 评论 | 0 |
+| 时间线事件 | 0 |
+| Release | 0 |
+| Release 资产 | 0 |
+| Fork | 0 |
+| Contributor | 107 |
+| Label | 9 |
+| Milestone | 0 |
+| Commit 评论 | 0 |
+| Actions 运行 | 0 |
 
-## 目录说明
+## 2. 附件与外部链接
+
+- 扫描源码/Wiki/协作 JSON 文件：148 个。
+- 提取 URL：1613 条；可下载附件候选：1 个。
+- 成功或缓存：1 个；失败：0 个。
+- 下载附件总大小：2.22KiB。
+- 所有 URL、分类、来源文件和失败原因见 `mirror/attachments/links.json`、`mirror/attachments/manifest.json` 与 `mirror/attachments/failures.json`。
+- 第三方普通网页链接不会被当作仓库附件整体抓取；GitHub 托管图片、Release 资产、仓库文件、Issue/PR 附件和 API 资产会尝试下载。
+
+## 3. Wiki 与其他功能
+
+- Wiki 克隆状态：`absent-or-disabled`。
+
+Wiki 错误摘要：
+```text
+Cloning into '/home/user/excelize-mirror-20270101/wiki-20270101-015617'...
+remote: Repository not found.
+fatal: repository 'https://github.com/bufanyun/excelize.wiki.git/' not found
 
 ```
+- GitHub Pages：未启用或无权限访问。
+- Discussions：上游仓库元数据显示未启用。
+- 原始 Git 引用（含可能存在的 `refs/pull/*`）保存在本地 bare 仓库和全量 bundle 中；GitHub 不允许直接推送 `refs/pull/*`，因此若有 PR，会额外映射为 `pr/N` 与 `pr/N-merge` 分支。
 
-mirror/INDEX.md            # Issue/PR 总索引（旧版备份 INDEX.prev.md）
-mirror/issues/NNNN-*.json  # Issue 正文与评论
-mirror/pulls/NNNN-*.json   # PR 正文、评论、评审、文件、提交
-mirror/metadata/           # 仓库/Release/标签/贡献者等元数据
-mirror/attachments/        # 评论与 Release 中的图片等附件（尽力抓取）
-mirror/scripts/            # 可复跑的自动化脚本
+## 4. 完整性校验
+
+- Git 引用比对：本地 20 条、远端 20 条；不一致 1 条，仅本地 0 条，仅远端 0 条。
+- 校验和：4 个通过，失败 0 个，缺失 0 个。
+- Release 资产：本地 5 个、远端 5 个；大小不一致 0 个，缺失 0 个。
+- Git bundle：通过。
+- 总体验证结果：**存在需人工复核项**。
+
+## 5. 元数据目录
+
+```text
+mirror/
+├── repository.json, releases.json, labels.json, ...
+├── issues/、pulls/、comments/、reviews/、timeline/
+├── attachments/（links/manifest/failures/files）
+├── actions-runs.json、actions-workflows.json
+├── wiki/（若 Wiki 已初始化）
+├── STATS.json、collection-errors.json、remote-refs.txt
+└── VERIFY.json（上传后的远端校验）
 ```
 
-## 复跑与校验
+## 6. 复跑与恢复
 
 ```bash
-
-bash mirror/scripts/run.sh   # 幂等续跑；同名附件校验通过后跳过，绝不删除已有资产
-
-sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
-
+bash scripts/extend_full_mirror.sh
+sha256sum -c SHA256SUMS.txt
+git bundle verify excelize-all-refs-*.bundle
 ```
 
-## 说明
+## 7. 说明
 
-- 本仓库为开源项目的只读镜像与离线归档，许可证与版权归原作者所有，详见上游 `LICENSE`。
-- 镜像新增的提交仅包含 `mirror/` 归档数据、`MIRROR.md` 与自动化脚本，不修改上游源码历史。
-- 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。
-
-<!-- MANUAL-APPEND-START -->
-
-## 6. 源码包补传与脚本修正（20270101-014613）
-
-首次归档 Release 已保留原始元数据与 Git bundle；19 个分支/标签源码包、合并源码包、源码 SHA256 清单和补传说明已作为新增资产上传。归档脚本已修正为显式收集 `source/` 下的本次运行源码包，后续运行不会遗漏。
-
-- 补传说明：`mirror/SOURCE-UPLOAD-ADDENDUM.md`
-- 源码清单：`extras/source-upload-manifest.json`
+本归档仅用于开源项目备份、审计和离线恢复；源代码、许可证和版权归原作者所有。脚本不执行 `git push --force`、`git push --mirror`、`git prune`、Release 资产删除或旧文件清理。若上游内容已被删除、附件签名过期或 Actions 日志超过保留期，会保留 HTTP 状态与错误信息，不伪造文件。

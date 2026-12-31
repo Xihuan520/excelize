@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-31T17:57:07Z",
+  "candidates": 3,
+  "ok": 3,
+  "failed_or_skipped": 0,
+  "attachments": [
+    {
+      "url": "https://codecov.io/gh/qax-os/excelize/branch/master/graph/badge.svg",
+      "sources": [
+        "README.md",
+        "README_zh.md"
+      ],
+      "ok": true,
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2273,
+      "sha256": "b87ca28c83b96c9cbd676a0fa1c02181276877b4434c4fc3ef8ee7770392e931",
+      "local_path": "attachments/external-files/844d616db3fe84f4-badge.svg",
+      "error": null,
+      "cached": false
+    },
+    {
+      "url": "https://img.shields.io/badge/Donate-PayPal-green.svg",
+      "sources": [
+        "README.md",
+        "README_zh.md"
+      ],
+      "ok": true,
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1285,
+      "sha256": "2f7982d14838f062093aa26746a5654c831e436f0f635c12bd67e6c31b7c56f4",
+      "local_path": "attachments/external-files/446f07f8b36dc0a7-Donate-PayPal-green.svg",
+      "error": null,
+      "cached": false
+    },
+    {
+      "url": "https://img.shields.io/badge/license-bsd-orange.svg",
+      "sources": [
+        "README.md",
+        "README_zh.md"
+      ],
+      "ok": true,
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1275,
+      "sha256": "9e74fa4a932d529eec3a12d57cdeaeac8e7f87b1dfe58123617eb8fea6da5376",
+      "local_path": "attachments/external-files/2cdc3fe16250d243-license-bsd-orange.svg",
+      "error": null,
+      "cached": false
+    }
+  ]
+}

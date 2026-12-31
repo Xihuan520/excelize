@@ -1,0 +1,26 @@
+[
+  {
+    "name": "formula",
+    "commit": {
+      "sha": "236ee61d201e45b1fe33a58b290adb7ee32d3488",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/236ee61d201e45b1fe33a58b290adb7ee32d3488"
+    },
+    "protected": false
+  },
+  {
+    "name": "master",
+    "commit": {
+      "sha": "74f6ea94eae45c8fb89a23cc94802e57ce279a84",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/74f6ea94eae45c8fb89a23cc94802e57ce279a84"
+    },
+    "protected": false
+  },
+  {
+    "name": "v2",
+    "commit": {
+      "sha": "4daa6ed0b46fdd994e46403feb049b162eca19b8",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/4daa6ed0b46fdd994e46403feb049b162eca19b8"
+    },
+    "protected": false
+  }
+]
