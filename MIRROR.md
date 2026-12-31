@@ -43,3 +43,10 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。
 
 <!-- MANUAL-APPEND-START -->
+
+## 6. 源码包补传与脚本修正（20270101-014613）
+
+首次归档 Release 已保留原始元数据与 Git bundle；19 个分支/标签源码包、合并源码包、源码 SHA256 清单和补传说明已作为新增资产上传。归档脚本已修正为显式收集 `source/` 下的本次运行源码包，后续运行不会遗漏。
+
+- 补传说明：`mirror/SOURCE-UPLOAD-ADDENDUM.md`
+- 源码清单：`extras/source-upload-manifest.json`

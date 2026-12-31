@@ -677,8 +677,13 @@ def make_report(upstream: dict, stats: dict, wiki: dict, actions: dict,
 
 
 def stage_assets(report: Path, release_notes: Path) -> None:
-    for fp in ARCH.rglob("*"):
-        if not fp.is_file() or fp.parent == ASSETS or fp.name == "SHA256SUMS.txt":
+    # 只收集本次运行的顶层报告/清单；pre-run-mirror 等子目录由元数据 tar 统一归档，
+    # 避免把同一批 JSON 以扁平文件名重复上传。
+    candidates = [fp for fp in ARCH.iterdir() if fp.is_file()]
+    # 分支/标签源码包位于独立的 source/ 目录，必须显式纳入 Release 资产。
+    candidates.extend(SRC.glob(f"*{RUN_ID}.tar.gz"))
+    for fp in candidates:
+        if fp.name == "SHA256SUMS.txt":
             continue
         dst = ASSETS / fp.name
         if dst.exists():
