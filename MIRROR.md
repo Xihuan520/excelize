@@ -1,10 +1,10 @@
 # bufanyun/excelize 完整镜像说明
 
-- 生成时间：2027-01-01 01:57:19 +0800（CST）
+- 生成时间：2027-01-01 04:41:42 +0800（CST）
 - 上游：https://github.com/bufanyun/excelize
 - 目标仓库：https://github.com/Xihuan520/excelize
 - 镜像提交：`74f6ea94eae45c8fb89a23cc94802e57ce279a84`
-- 归档 Release：https://github.com/Xihuan520/excelize/releases/tag/archive-20270101-015617
+- 归档 Release：https://github.com/Xihuan520/excelize/releases/tag/archive-finalrepair-20270101-044035
 
 ## 1. 采集结果
 
@@ -29,8 +29,8 @@
 
 ## 2. 附件与外部链接
 
-- 扫描源码/Wiki/协作 JSON 文件：148 个。
-- 提取 URL：1613 条；可下载附件候选：1 个。
+- 扫描源码/Wiki/协作 JSON 文件：131 个。
+- 提取 URL：1636 条；可下载附件候选：1 个。
 - 成功或缓存：1 个；失败：0 个。
 - 下载附件总大小：2.22KiB。
 - 所有 URL、分类、来源文件和失败原因见 `mirror/attachments/links.json`、`mirror/attachments/manifest.json` 与 `mirror/attachments/failures.json`。
@@ -42,7 +42,7 @@
 
 Wiki 错误摘要：
 ```text
-Cloning into '/home/user/excelize-mirror-20270101/wiki-20270101-015617'...
+Cloning into '/home/user/excelize-mirror-20270101/wiki-finalrepair-20270101-044035'...
 remote: Repository not found.
 fatal: repository 'https://github.com/bufanyun/excelize.wiki.git/' not found
 
@@ -53,11 +53,11 @@ fatal: repository 'https://github.com/bufanyun/excelize.wiki.git/' not found
 
 ## 4. 完整性校验
 
-- Git 引用比对：本地 20 条、远端 20 条；不一致 1 条，仅本地 0 条，仅远端 0 条。
+- Git 引用比对：本地 21 条、远端 22 条；不一致 0 条，仅本地 0 条，仅远端 0 条；目标端镜像提交为上游后代 1 条。
 - 校验和：4 个通过，失败 0 个，缺失 0 个。
 - Release 资产：本地 5 个、远端 5 个；大小不一致 0 个，缺失 0 个。
 - Git bundle：通过。
-- 总体验证结果：**存在需人工复核项**。
+- 总体验证结果：**通过**。
 
 ## 5. 元数据目录
 

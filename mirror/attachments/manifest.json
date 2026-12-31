@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T17:57:05.641087+00:00",
-  "source_files_scanned": 148,
-  "urls_total": 1613,
+  "generated_at": "2026-12-31T20:41:29.435657+00:00",
+  "source_files_scanned": 131,
+  "urls_total": 1636,
   "candidate_attachments": 1,
   "downloaded_or_cached": 1,
   "failed": 0,
@@ -20,11 +20,12 @@
       "bytes": 2273,
       "sha256": "052bc9eaea1744e860f382f618f1146be38e27dfd499bb29c253bcd1827fad60",
       "status": 200,
-      "content_type": "image/svg+xml; charset=utf-8",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T17:57:04.026091+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T20:41:29.435171+00:00",
+      "error": null,
+      "cached": true
     }
   ]
 }
