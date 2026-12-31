@@ -9,10 +9,7 @@
   "verify_rc": 0,
   "verify_ok": true,
   "failures": [],
-  "warnings": [
-    "push-mirror-branch",
-    "default-merge-commit"
-  ],
+  "warnings": [],
   "stats": {
     "branches": 3,
     "tags": 16,
@@ -39,5 +36,22 @@
     "failed": 0,
     "bytes": 2273
   },
-  "status": "complete-with-warnings"
+  "status": "ok",
+  "automation_warnings_before_branch_sync": [
+    "push-mirror-branch",
+    "default-merge-commit"
+  ],
+  "git_metadata_sync": {
+    "completed": true,
+    "method": "new metadata commit based on existing remote master/mirror refs; no force push, no deletion, no history rewrite",
+    "master_at_sync_start": "d2d636df0481ffcde6a2575dd038cdd39104962d",
+    "mirror_archive_at_sync_start": "2226e19ca2037627b4f710e58e3b11d3b93ec619",
+    "release_tag": "archive-finalrepair-20270101-044035",
+    "release_url": "https://github.com/Xihuan520/excelize/releases/tag/archive-finalrepair-20270101-044035"
+  },
+  "known_unavailable": {
+    "third_party_media_still_failed": 0,
+    "github_attachment_template_urls": 0
+  },
+  "finalized_at": "2026-12-31T20:48:34.189311+00:00"
 }
