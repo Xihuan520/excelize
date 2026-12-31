@@ -1,0 +1,162 @@
+[
+  {
+    "name": "v2.5.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.5.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.5.0",
+    "commit": {
+      "sha": "e37e060d6f97274c1e967cea40609623493bce25",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/e37e060d6f97274c1e967cea40609623493bce25"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuNS4w"
+  },
+  {
+    "name": "v2.4.1",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.4.1",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.4.1",
+    "commit": {
+      "sha": "933159f9391f9be1b41b51e85885722124f8a7aa",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/933159f9391f9be1b41b51e85885722124f8a7aa"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuNC4x"
+  },
+  {
+    "name": "v2.4.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.4.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.4.0",
+    "commit": {
+      "sha": "d42834f3a82cebe6b54fd67b1f7f50582ea287dc",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/d42834f3a82cebe6b54fd67b1f7f50582ea287dc"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuNC4w"
+  },
+  {
+    "name": "v2.3.2",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.3.2",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.3.2",
+    "commit": {
+      "sha": "71829c520235b733870563f30dceef9ef4dbbb98",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/71829c520235b733870563f30dceef9ef4dbbb98"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMy4y"
+  },
+  {
+    "name": "v2.3.1",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.3.1",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.3.1",
+    "commit": {
+      "sha": "89465f41b5a29ac2e1debe16b8cb6f59c344f917",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/89465f41b5a29ac2e1debe16b8cb6f59c344f917"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMy4x"
+  },
+  {
+    "name": "v2.3.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.3.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.3.0",
+    "commit": {
+      "sha": "843bd24e56450791ad122a2f3875956a0a70ec6e",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/843bd24e56450791ad122a2f3875956a0a70ec6e"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMy4w"
+  },
+  {
+    "name": "v2.2.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.2.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.2.0",
+    "commit": {
+      "sha": "0feb819d4c08ab52e806214b23d673001bd9fe3e",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/0feb819d4c08ab52e806214b23d673001bd9fe3e"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMi4w"
+  },
+  {
+    "name": "v2.1.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.1.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.1.0",
+    "commit": {
+      "sha": "e51aff2d9562bbfb290ef76a948facb6d4660eff",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/e51aff2d9562bbfb290ef76a948facb6d4660eff"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMS4w"
+  },
+  {
+    "name": "v2.0.2",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.0.2",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.0.2",
+    "commit": {
+      "sha": "a00ba75f0f294ce04bfe8d25703d13cd27d6284f",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/a00ba75f0f294ce04bfe8d25703d13cd27d6284f"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMC4y"
+  },
+  {
+    "name": "v2.0.1",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.0.1",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.0.1",
+    "commit": {
+      "sha": "dc8210d4a7d18f6425f6f18dc383b26778883715",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/dc8210d4a7d18f6425f6f18dc383b26778883715"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMC4x"
+  },
+  {
+    "name": "v2.0.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v2.0.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v2.0.0",
+    "commit": {
+      "sha": "b1f632d4084130628f10906ff6a7bb55022e4c08",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/b1f632d4084130628f10906ff6a7bb55022e4c08"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjIuMC4w"
+  },
+  {
+    "name": "v1.4.1",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v1.4.1",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v1.4.1",
+    "commit": {
+      "sha": "dea7ba0ec43a4c29a6642d02b6edc73b8b0369f0",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/dea7ba0ec43a4c29a6642d02b6edc73b8b0369f0"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjEuNC4x"
+  },
+  {
+    "name": "v1.4.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v1.4.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v1.4.0",
+    "commit": {
+      "sha": "3e004d900b103379c2d62657a3070de4a2e8585a",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/3e004d900b103379c2d62657a3070de4a2e8585a"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjEuNC4w"
+  },
+  {
+    "name": "v1.3.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v1.3.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v1.3.0",
+    "commit": {
+      "sha": "eb62256d165607c6877ce88efbba10c119137b3d",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/eb62256d165607c6877ce88efbba10c119137b3d"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjEuMy4w"
+  },
+  {
+    "name": "v1.2.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v1.2.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v1.2.0",
+    "commit": {
+      "sha": "6d634ca320acca28a84f25888a04c0861548d5ed",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/6d634ca320acca28a84f25888a04c0861548d5ed"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjEuMi4w"
+  },
+  {
+    "name": "v1.1.0",
+    "zipball_url": "https://api.github.com/repos/bufanyun/excelize/zipball/refs/tags/v1.1.0",
+    "tarball_url": "https://api.github.com/repos/bufanyun/excelize/tarball/refs/tags/v1.1.0",
+    "commit": {
+      "sha": "1ec2661dda1ef16f58b2a3d614b11a2bcd0a2f2f",
+      "url": "https://api.github.com/repos/bufanyun/excelize/commits/1ec2661dda1ef16f58b2a3d614b11a2bcd0a2f2f"
+    },
+    "node_id": "REF_kwDOGtztBbByZWZzL3RhZ3MvdjEuMS4w"
+  }
+]

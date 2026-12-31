@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "cloned": false,
+  "pushed": false,
+  "bundle": null,
+  "error": "Cloning into '/home/user/excelize-mirror-20270101/wiki'...\nremote: Repository not found.\nfatal: repository 'https://github.com/bufanyun/excelize.wiki.git/' not found\n",
+  "note": "Wiki 功能可能开启但尚无提交，或当前不可访问；未伪造内容。"
+}
